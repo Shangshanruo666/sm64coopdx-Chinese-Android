@@ -43,7 +43,7 @@ jobs:
             - name: Install djui_modern
               run: |
                 curl -LSs "https://raw.githubusercontent.com/Shangshanruo666/djui_modern/${DJUI_MODERN_REF}/install.sh" \
-                  | bash -s "${DJUI_MODERN_REF}" --target android
+                  | bash -s "${DJUI_MODERN_REF}" --android
 
             - name: Build the game
               run: |
