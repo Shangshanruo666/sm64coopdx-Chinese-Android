@@ -80,6 +80,16 @@ GODDARD_SRC_DIRS := $(addprefix $(LOCAL_PATH)/,$(GODDARD_SRC_DIRS))
 LEVEL_C_FILES := $(wildcard $(LOCAL_PATH)/levels/*/leveldata.c) $(wildcard $(LOCAL_PATH)/levels/*/script.c) $(wildcard $(LOCAL_PATH)/levels/*/geo.c)
 C_FILES := $(foreach dir,$(SRC_DIRS),$(wildcard $(dir)/*.c)) $(LEVEL_C_FILES)
 CXX_FILES := $(foreach dir,$(SRC_DIRS),$(wildcard $(dir)/*.cpp))
+IMGUI_DIR := $(LOCAL_PATH)/src/pc/djui_modern
+CXX_FILES += $(IMGUI_DIR)/imgui/imgui.cpp \
+             $(IMGUI_DIR)/imgui/imgui_draw.cpp \
+             $(IMGUI_DIR)/imgui/imgui_tables.cpp \
+             $(IMGUI_DIR)/imgui/imgui_widgets.cpp \
+             $(IMGUI_DIR)/cimgui/dcimgui.cpp \
+             $(IMGUI_DIR)/cimgui/cimgui_impl_sdl2.cpp \
+             $(IMGUI_DIR)/cimgui/cimgui_impl_opengl3.cpp \
+             $(IMGUI_DIR)/imgui/backends/imgui_impl_sdl2.cpp \
+             $(IMGUI_DIR)/imgui/backends/imgui_impl_opengl3.cpp
 
 ULTRA_C_FILES := \
   alBnkfNew.c \
@@ -104,7 +114,7 @@ LOCAL_SHORT_COMMANDS := true
 LOCAL_SHARED_LIBRARIES := sdl2 curl
 LOCAL_STATIC_LIBRARIES := lua5.3.5 coopnet libjuice
 LOCAL_LDLIBS := -lEGL -lGLESv3 -llog -lz -pthread -rdynamic -ldl -landroid
-LOCAL_C_INCLUDES := $(LOCAL_PATH)/include $(LOCAL_PATH)/include/android_execinfo $(LOCAL_PATH)/src $(LOCAL_PATH)/sound $(LOCAL_PATH)/lib/lua/include $(LOCAL_PATH)/lib/coopnet/include $(LOCAL_PATH)/lib/sdl2/include $(LOCAL_PATH)/lib/curl/include $(PC_BUILD_DIR) $(PC_BUILD_DIR)/include $(JNI_H_INCLUDE)
+LOCAL_C_INCLUDES := $(LOCAL_PATH)/include $(LOCAL_PATH)/include/android_execinfo $(LOCAL_PATH)/src $(LOCAL_PATH)/sound $(LOCAL_PATH)/lib/lua/include $(LOCAL_PATH)/lib/coopnet/include $(LOCAL_PATH)/lib/sdl2/include $(LOCAL_PATH)/lib/curl/include $(PC_BUILD_DIR) $(PC_BUILD_DIR)/include $(JNI_H_INCLUDE) $(LOCAL_PATH)/src/pc/djui_modern/cimgui $(LOCAL_PATH)/src/pc/djui_modern/imgui $(LOCAL_PATH)/src/pc/djui_modern/imgui/backends
 LOCAL_CFLAGS := -DNON_MATCHING -DAVOID_UB -DTARGET_LINUX -DTARGET_ANDROID -DENABLE_OPENGL -DWIDESCREEN -DF3DEX_GBI_2E -D_LANGUAGE_C -DNO_SEGMENTED_MEMORY -D$(VERSION_DEF) -DSTDC_HEADERS -DDYNOS -DCOOP -DCOOPNET -DUSE_GLES -DTEXTURE_FIX -DBETTERCAMERA -DEXT_OPTIONS_MENU -DIMMEDIATELOAD -DRAPI_GL=1 -DWAPI_SDL2=1 -DAAPI_SDL2=1 -DCAPI_SDL2 -DHAVE_SDL2=1 -O3 -w
 ifeq ($(TOUCH_CONTROLS),1)
   LOCAL_CFLAGS += -DTOUCH_CONTROLS
