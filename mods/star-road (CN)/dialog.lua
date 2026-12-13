@@ -6,7 +6,7 @@ smlua_text_utils_dialog_replace(DIALOG_000, 1, 5, 30, 200, "--警告--\
 
 smlua_text_utils_dialog_replace(DIALOG_001, 1, 6, 95, 200, "喂，你！最好小心\
 点，不然会被敌人\
-的水炸弹炸飞！\
+的水珠炸弹炸飞！\
 我们是热爱海洋和\
 天空的和平炸弹\
 兵，但那些家伙\
@@ -171,13 +171,12 @@ smlua_text_utils_dialog_replace(DIALOG_017, 1, 6, 30, 200, "又是你！你是�
 smlua_text_utils_dialog_replace(DIALOG_018, 1, 2, 30, 200, "生命……正在消\
 逝。")
 
-smlua_text_utils_dialog_replace(DIALOG_019, 1, 6, 30, 200, "嗯，红色飞行龟大\
-概很难从这个小入\
-口通过。如果你用\
-的是SM64SR镜头控\
-制代码，进入洞穴\
-时按住[R]帮他\
-进来。")
+smlua_text_utils_dialog_replace(DIALOG_019, 1, 6, 30, 200, "嗯，朱盖木大概很\
+难从这个小入口通\
+过。如果你用的是\
+SM64SR镜头控制代\
+码，进入洞穴时按\
+住[R]帮他进来。")
 
 smlua_text_utils_dialog_replace(DIALOG_020, 1, 4, 95, 150, "亲爱的马力欧，\
 只是想祝你好运，\
@@ -244,10 +243,10 @@ smlua_text_utils_dialog_replace(DIALOG_033, 1, 6, 30, 200, "干得好，马力�
 霸王剩下的邪恶手\
 下赶出去了。")
 
-smlua_text_utils_dialog_replace(DIALOG_034, 1, 6, 30, 200, "午安。这里是红色\
-飞行龟兄弟，正在\
-公主城堡外进行现\
-场报道。\
+smlua_text_utils_dialog_replace(DIALOG_034, 1, 6, 30, 200, "午安。这里是朱盖木\
+兄弟，正在公主城\
+堡外进行现场报\
+道。\
 \
 马力欧刚刚到达\
 现场，我们将全程\
@@ -271,8 +270,8 @@ smlua_text_utils_dialog_replace(DIALOG_034, 1, 6, 30, 200, "午安。这里是�
 些操作。\
 \
 目前现场报道完\
-毕，这里是红色飞\
-行龟兄弟。")
+毕，这里是朱盖木\
+兄弟。")
 
 smlua_text_utils_dialog_replace(DIALOG_035, 1, 6, 30, 200, "哇马力欧，你真的\
 拿到所有力量之星\
