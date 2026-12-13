@@ -1,8 +1,7 @@
-smlua_text_utils_dialog_replace(DIALOG_000, 1, 5, 30, 200, "--警告--\
-地面不稳\
-定。在任何情况下\
-都不要使用臀部撞\
-地！")
+smlua_text_utils_dialog_replace(DIALOG_000, 1, 4, 30, 200, "--警告--\
+地面不稳定。在任\
+何情况下都不要使\
+用臀部撞地！")
 
 smlua_text_utils_dialog_replace(DIALOG_001, 1, 6, 95, 200, "喂，你！最好小心\
 点，不然会被敌人\
@@ -19,11 +18,10 @@ smlua_text_utils_dialog_replace(DIALOG_001, 1, 6, 95, 200, "喂，你！最好�
 们把★抢回来吗？\
 祝你好运！")
 
-smlua_text_utils_dialog_replace(DIALOG_002, 1, 5, 95, 200, "幸好我们早早把他\
-们的船弄沉了，\
-真不敢想象那些大\
-炮会造成多大破\
-坏！")
+smlua_text_utils_dialog_replace(DIALOG_002, 1, 4, 95, 200, "幸好我们早早把他\
+们的船弄沉了，真\
+不敢想象那些大炮\
+会造成多大破坏！")
 
 smlua_text_utils_dialog_replace(DIALOG_003, 1, 6, 95, 200, "嘿马力欧，又见面\
 了！我本来是来这\
@@ -59,7 +57,7 @@ smlua_text_utils_dialog_replace(DIALOG_005, 1, 6, 30, 200, "嘿，马力欧！\
 \
 准备……\
 \
-//出发！//不去")
+//出发！/不去")
 
 smlua_text_utils_dialog_replace(DIALOG_006, 1, 5, 30, 200, "喂！！！别想骗\
 我。你必须跑完全\
@@ -87,7 +85,7 @@ smlua_text_utils_dialog_replace(DIALOG_009, 1, 6, 30, 200, "又见面了，马�
 来比赛吗？先到山\
 顶的人赢！\
 \
-//出发//不去")
+//出发///不去")
 
 smlua_text_utils_dialog_replace(DIALOG_010, 1, 6, 30, 200, "你踩到了飞行帽开\
 关。戴上飞行帽就\
@@ -97,7 +95,7 @@ smlua_text_utils_dialog_replace(DIALOG_010, 1, 6, 30, 200, "你踩到了飞行�
 \
 要存档吗？\
 \
-//是//否")
+//是////否")
 
 smlua_text_utils_dialog_replace(DIALOG_011, 1, 6, 30, 200, "你刚踩到了金属帽\
 开关！金属帽能让\
@@ -107,7 +105,7 @@ smlua_text_utils_dialog_replace(DIALOG_011, 1, 6, 30, 200, "你刚踩到了金�
 \
 要存档吗？\
 \
-//是//否")
+//是////否")
 
 smlua_text_utils_dialog_replace(DIALOG_012, 1, 6, 30, 200, "你刚踩到了隐身帽\
 开关。隐身帽能让\
@@ -117,13 +115,13 @@ smlua_text_utils_dialog_replace(DIALOG_012, 1, 6, 30, 200, "你刚踩到了隐�
 \
 要存档吗？\
 \
-//是//否")
+//是////否")
 
 smlua_text_utils_dialog_replace(DIALOG_013, 1, 5, 30, 200, "你收集了100枚硬\
 币！马力欧从星星\
 中获得了更多力\
 量。要存档吗？\
-//是//否")
+//是////否")
 
 smlua_text_utils_dialog_replace(DIALOG_014, 1, 6, 30, 200, "哇！又得到一颗力\
 量之星！马力欧从\
@@ -136,22 +134,22 @@ smlua_text_utils_dialog_replace(DIALOG_014, 1, 6, 30, 200, "哇！又得到一�
 smlua_text_utils_dialog_replace(DIALOG_015, 1, 6, 30, 200, "嘿，别把我当成那\
 些急性子。我可不\
 是那种会爆炸的\
-人。我叫鲍勃，\
-你是……？很高兴\
-认识你，马力\
-欧！我是来看查克\
-亚投掷比赛的，\
-但比赛延期了，\
-只好在这里等到下\
-周。既然你在探索\
-这里，给你个提\
-示。我听说查克亚\
-们把金属帽开关藏\
-在附近了。他们大\
-概用紫色开关把入\
-口藏了起来。\
-祝你好运找\
-到它！")
+人。我叫鲍勃，你\
+是……？很高兴认\
+识你，马力欧！\
+我是来看查克亚投\
+掷比赛的，但比赛\
+延期了，只好在这\
+里等到下周。既然\
+你在探索这里，给\
+你个提示。我听\
+说查克亚们把金属\
+帽开关藏在附近\
+了。他们大概用紫\
+色开关把入口藏了\
+起来。\
+祝你好运找到\
+它！")
 
 smlua_text_utils_dialog_replace(DIALOG_016, 1, 6, 30, 200, "看到这些柱子上的\
 1-up标记了吗？\
@@ -188,8 +186,7 @@ smlua_text_utils_dialog_replace(DIALOG_021, 1, 1, 95, 200, "酷霸王音效")
 smlua_text_utils_dialog_replace(DIALOG_022, 1, 2, 95, 200, "现在还打不开这扇\
 门。")
 
-smlua_text_utils_dialog_replace(DIALOG_023, 1, 2, 95, 200, "这把钥匙\
-对不上！")
+smlua_text_utils_dialog_replace(DIALOG_023, 1, 1, 95, 200, "这把钥匙对不上！")
 
 smlua_text_utils_dialog_replace(DIALOG_024, 1, 3, 95, 200, "你没有足够的力量\
 之星来打破这扇门\
@@ -226,10 +223,9 @@ smlua_text_utils_dialog_replace(DIALOG_030, 1, 6, 30, 200, "你知道吗？跳�
 smlua_text_utils_dialog_replace(DIALOG_031, 1, 6, 30, 200, "哇，你完全打破了\
 我的纪录！我保证\
 下次比赛会更努力\
-训练。下次见，\
-这是你的奖品。\
-恭喜你，马\
-力欧！")
+训练。下次见，这\
+是你的奖品。\
+恭喜你，马力欧！")
 
 smlua_text_utils_dialog_replace(DIALOG_032, 1, 2, 30, 200, "马力欧……你不能\
 让酷霸王赢！")
@@ -243,9 +239,9 @@ smlua_text_utils_dialog_replace(DIALOG_033, 1, 6, 30, 200, "干得好，马力�
 霸王剩下的邪恶手\
 下赶出去了。")
 
-smlua_text_utils_dialog_replace(DIALOG_034, 1, 6, 30, 200, "午安。这里是朱盖木\
-兄弟，正在公主城\
-堡外进行现场报\
+smlua_text_utils_dialog_replace(DIALOG_034, 1, 6, 30, 200, "午安。这里是朱盖\
+木兄弟，正在公主\
+城堡外进行现场报\
 道。\
 \
 马力欧刚刚到达\
@@ -253,20 +249,21 @@ smlua_text_utils_dialog_replace(DIALOG_034, 1, 6, 30, 200, "午安。这里是�
 拍摄他进入城堡并\
 寻找失踪力量之星\
 的过程。作为经验\
-丰富的摄影师，\
-我们会从推荐角\
-度拍摄，但你可以\
-用[C]按钮改变镜头\
-角度。如果无法再\
-调整视角，我们会\
-发出嗡嗡声。\
+丰富的摄影师，我\
+们会从推荐角度\
+拍摄，但你可以用\
+[C]按钮改变镜头角\
+度。如果无法再调\
+整视角，我们会发\
+出嗡嗡声。\
 想查看周围环境\
-时，停下来按[C]^。\
+时，停下来按\
+[C]^。\
 \
 按[A]继续游戏。\
 用[R]按钮切换镜头\
-模式。沿途的告示\
-牌会再次说明这\
+模式。沿途的告\
+示牌会再次说明这\
 些操作。\
 \
 目前现场报道完\
@@ -304,9 +301,8 @@ smlua_text_utils_dialog_replace(DIALOG_036, 1, 5, 30, 200, "你最棒了，马�
 smlua_text_utils_dialog_replace(DIALOG_037, 1, 2, 30, 200, "我赢了！下次好运\
 吧，伙计。")
 
-smlua_text_utils_dialog_replace(DIALOG_038, 1, 3, 95, 200, "你的星星力量打破\
-了这扇门\
-的封印！")
+smlua_text_utils_dialog_replace(DIALOG_038, 1, 2, 95, 200, "你的星星力量打破\
+了这扇门的封印！")
 
 smlua_text_utils_dialog_replace(DIALOG_039, 1, 6, 30, 200, "你弄清楚怎么到达\
 星跃塔顶端的观景\
@@ -321,20 +317,19 @@ smlua_text_utils_dialog_replace(DIALOG_040, 1, 5, 30, 200, "你现在还要继�
 拿那边酷霸王的力\
 量之星吧。")
 
-smlua_text_utils_dialog_replace(DIALOG_041, 1, 6, 30, 200, "我赢了！你输了！\
+smlua_text_utils_dialog_replace(DIALOG_041, 1, 5, 30, 200, "我赢了！你输了！\
 哈哈哈！\
 \
 现在看起来没那么\
-快了吧，\
-马力欧？")
+快了吧，马力欧？")
 
 smlua_text_utils_dialog_replace(DIALOG_042, 1, 3, 30, 200, "这里是个坐下来盯\
 着星星看的好地\
 方……")
 
 smlua_text_utils_dialog_replace(DIALOG_043, 1, 3, 30, 200, "喂，从我屋顶上下\
-去！你太重了，\
-会把它压坏的！")
+去！你太重了，会\
+把它压坏的！")
 
 smlua_text_utils_dialog_replace(DIALOG_044, 1, 6, 95, 200, "谁在那里？谁打扰\
 了我的晚餐？\
@@ -398,16 +393,15 @@ smlua_text_utils_dialog_replace(DIALOG_051, 1, 6, 30, 200, "我想弹钢琴，�
 
 smlua_text_utils_dialog_replace(DIALOG_052, 1, 6, 30, 200, "阴森帽子洞窟\
 \
-隐身帽之谜\
-有风的飞行帽井\
+隐身帽之谜有风的\
+飞行帽井\
 \
 酷霸王的滑溜沼\
-泽\
-复古混音城堡\
+泽复古混音城堡\
 \
 酷霸王的彩虹轰鸣\
-蘑菇山小镇\
-沙地滑道秘密\
+蘑菇山小镇沙地滑\
+道秘密\
 \
 隐藏宫殿终章")
 
@@ -441,7 +435,7 @@ smlua_text_utils_dialog_replace(DIALOG_055, 1, 6, 30, 200, "嘿马力欧，还�
 来比赛吗？准\
 备……\
 \
-//出发//不去")
+//出发///不去")
 
 smlua_text_utils_dialog_replace(DIALOG_056, 1, 5, 30, 200, "哇，你真快！\
 拿着这个。我没有\
@@ -461,12 +455,11 @@ smlua_text_utils_dialog_replace(DIALOG_058, 1, 6, 30, 200, "非常感谢你找�
 从现在开始我得看\
 紧他了。如果你愿\
 意，可以拿这颗我\
-找到的★作为\
-谢礼。")
+找到的★作为谢\
+礼。")
 
-smlua_text_utils_dialog_replace(DIALOG_059, 1, 3, 30, 200, "我会继续练习，\
-总有一天\
-能赢你！")
+smlua_text_utils_dialog_replace(DIALOG_059, 1, 2, 30, 200, "我会继续练习，总\
+有一天能赢你！")
 
 smlua_text_utils_dialog_replace(DIALOG_060, 1, 6, 30, 200, "如果你能射穿那五\
 个圆环，我打赌会\
@@ -489,19 +482,17 @@ smlua_text_utils_dialog_replace(DIALOG_061, 1, 6, 30, 200, "你觉得今天红�
 
 smlua_text_utils_dialog_replace(DIALOG_063, 1, 1, 30, 200, "我是错误。")
 
-smlua_text_utils_dialog_replace(DIALOG_064, 1, 2, 30, 200, "通往流管\
-下水道。")
+smlua_text_utils_dialog_replace(DIALOG_064, 1, 1, 30, 200, "通往流管下水道。")
 
 smlua_text_utils_dialog_replace(DIALOG_065, 1, 6, 30, 200, "是时候和酷霸王进\
 行最终对决了！\
 祝你好运，谢谢你\
 游玩。不过这还不\
 是全部……你还没\
-收集齐120颗星\
-星对吧？试试看全\
-部收集起来，也许\
-会有好事\
-发生……")
+收集齐120颗星星\
+对吧？试试看全部\
+收集起来，也许会\
+有好事发生……")
 
 smlua_text_utils_dialog_replace(DIALOG_066, 1, 6, 30, 200, "你看到天上那个巨\
 大的破碎星星了\
@@ -527,8 +518,7 @@ smlua_text_utils_dialog_replace(DIALOG_067, 1, 6, 30, 200, "可惜我没空亲�
 的吞食花吧？\
 提醒你，它们对讨\
 厌的水管工胃口可\
-大了！哇\
-哈哈哈！")
+大了！哇哈哈哈！")
 
 smlua_text_utils_dialog_replace(DIALOG_068, 1, 6, 30, 200, "这里是致命熔岩\
 地！如果着火或掉\
@@ -549,8 +539,8 @@ smlua_text_utils_dialog_replace(DIALOG_070, 1, 6, 30, 200, "你可以随时从�
 回城堡大厅。\
 只要停下来站着，\
 按开始键暂停游\
-戏，然后选择『\
-退出关卡』。\
+戏，然后选择\
+『退出关卡』。\
 \
 你不需要在一个关\
 卡里收集所有力量\
@@ -576,8 +566,8 @@ smlua_text_utils_dialog_replace(DIALOG_071, 1, 6, 30, 200, "前方危险！小�
 入！如果觉得头\
 晕，就跑到高处呼\
 吸新鲜空气！\
-圆圈：避难所箭\
-头：入口-出口")
+圆圈：避难所\
+箭头：入口-出口")
 
 smlua_text_utils_dialog_replace(DIALOG_072, 1, 6, 30, 200, "注意：这条星光大\
 道至少需要65颗力\
@@ -594,14 +584,13 @@ smlua_text_utils_dialog_replace(DIALOG_074, 1, 6, 30, 200, "你可以用指尖�
 悬崖或岩架的边\
 缘，并挂在上面。\
 \
-要从边缘放下，\
-朝马力欧背后方\
-向拨动摇杆或按[Z]\
-按钮。要爬上岩\
-架，向上拨动摇杆\
-或在抓住边缘后立\
-刻按[A]快速爬上\
-去。")
+要从边缘放下，朝\
+马力欧背后方向\
+拨动摇杆或按[Z]按\
+钮。要爬上岩架，\
+向上拨动摇杆或在\
+抓住边缘后立刻按\
+[A]快速爬上去。")
 
 smlua_text_utils_dialog_replace(DIALOG_075, 1, 6, 30, 200, "马力欧！！我的城\
 堡陷入了巨大的危\
@@ -609,8 +598,8 @@ smlua_text_utils_dialog_replace(DIALOG_075, 1, 6, 30, 200, "马力欧！！我�
 王干的……也知道\
 只有你能阻止他！\
 城堡里被酷霸王\
-封印的门能用星\
-星力量打开。\
+封印的门能用星星\
+力量打开。\
 \
 但城堡里有秘密通\
 道，是酷霸王还没\
@@ -625,10 +614,10 @@ smlua_text_utils_dialog_replace(DIALOG_075, 1, 6, 30, 200, "马力欧！！我�
 务。拜托了，马力\
 欧，你必须帮助我\
 们！找回城堡里所\
-有的力量之星，\
-把我们从这可怕\
-的监狱里解放出\
-来！拜托！")
+有的力量之星，把\
+我们从这可怕的\
+监狱里解放出来！\
+拜托！")
 
 smlua_text_utils_dialog_replace(DIALOG_076, 1, 6, 30, 200, "你在看什么？\
 我没有卡住！\
@@ -641,15 +630,15 @@ smlua_text_utils_dialog_replace(DIALOG_076, 1, 6, 30, 200, "你在看什么？\
 欧！")
 
 smlua_text_utils_dialog_replace(DIALOG_077, 1, 6, 150, 200, "有人说如果你收集\
-了120颗力量之\
-星，并在这个位置\
-按[C]^向星之灵祈\
+了120颗力量之星，\
+并在这个位置按\
+[C]^向星之灵祈\
 祷，就会有好事发\
 生。")
 
 smlua_text_utils_dialog_replace(DIALOG_078, 1, 6, 30, 200, "★★★★★★★★★★★★★\
-超级马力欧\
-星光大道\
+超级马力欧星光大\
+道\
 \
 by Skelux\
 ★★★★★★★★★★★★★\
@@ -658,21 +647,21 @@ Frauber - 漏洞修复\
 与使用的工具。\
 VL-Tone - 使用的工\
 具。\
-Yoshielectron - 有用\
-的文档。\
+Yoshielectron - 有\
+用的文档。\
 Toxic - 测试与各种\
 反馈。\
 CPUhacka101 - 各种反\
 馈。\
-SubDrag - 使用的工\
-具。\
+SubDrag - 使用的\
+工具。\
 Shangshanruo - 文本汉\
 化。\
 \
 感谢大部分原始\
 MIDI文件的创作\
-者，以及原版\
-SM64团队。\
+者，以及原版SM64\
+团队。\
 感谢支持星光大道\
 并激励我继续工作\
 的人。\
@@ -693,23 +682,23 @@ smlua_text_utils_dialog_replace(DIALOG_079, 1, 6, 30, 200, "哎哟！放我下�
 给你一样真正好的\
 东西。怎么样？\
 \
-//放了他//先等等")
+//放了他/先等等")
 
 smlua_text_utils_dialog_replace(DIALOG_080, 1, 1, 30, 200, "嘻嘻嘻嘻！")
 
 smlua_text_utils_dialog_replace(DIALOG_081, 1, 6, 30, 200, "到了，你已经到达\
-隐藏宫殿终章，\
-最终关卡！即使你\
-完不成这个挑战，\
-能走到这里已经很\
-了不起了。")
+隐藏宫殿终章，最\
+终关卡！即使你完\
+不成这个挑战，能\
+走到这里已经很了\
+不起了。")
 
-smlua_text_utils_dialog_replace(DIALOG_082, 1, 6, 30, 200, "见到你真高兴，\
-马力欧！错过跳跃\
-课真是后患无\
-穷……我进来给你\
-找★，结果够不到\
-出去的水管！\
+smlua_text_utils_dialog_replace(DIALOG_082, 1, 6, 30, 200, "见到你真高兴，马\
+力欧！错过跳跃课\
+真是后患无穷……\
+我进来给你找★，\
+结果够不到出去的\
+水管！\
 既然你来了，就拿\
 走吧。也请把我推\
 上水管。呵呵。")
@@ -728,12 +717,11 @@ smlua_text_utils_dialog_replace(DIALOG_083, 1, 6, 30, 200, "嗨，马力欧！\
 量之星给你，马\
 力欧！")
 
-smlua_text_utils_dialog_replace(DIALOG_084, 1, 6, 30, 200, "嘿，把我放下来！\
+smlua_text_utils_dialog_replace(DIALOG_084, 1, 5, 30, 200, "嘿，把我放下来！\
 我可没说你可以进\
 我家！你到底怎么\
 进来的？拿着这颗\
-★，别再\
-回来了。")
+★，别再回来了。")
 
 smlua_text_utils_dialog_replace(DIALOG_085, 1, 6, 30, 200, "你在这房子里一点\
 机会都没有。\
@@ -783,12 +771,11 @@ smlua_text_utils_dialog_replace(DIALOG_091, 2, 3, 30, 200, "危险！强风！\
 但风能让人舒服地\
 乘风而行。")
 
-smlua_text_utils_dialog_replace(DIALOG_092, 1, 6, 30, 200, "还想阻止我吗，\
-马力欧？就算你能\
-通过我美味的蓝莓\
-大流氓，也永远打\
-不败我！哇哈哈\
-哈！")
+smlua_text_utils_dialog_replace(DIALOG_092, 1, 5, 30, 200, "还想阻止我吗，马\
+力欧？就算你能通\
+过我美味的蓝莓大\
+流氓，也永远打不\
+败我！哇哈哈哈！")
 
 smlua_text_utils_dialog_replace(DIALOG_093, 1, 6, 30, 200, "我警告过你，马力\
 欧。这个神秘的世\
@@ -796,9 +783,9 @@ smlua_text_utils_dialog_replace(DIALOG_093, 1, 6, 30, 200, "我警告过你，�
 的力量，你甚至能\
 看到我的皮肤散发\
 着纯粹的力量！\
-我会把你弹开，\
-然后蘑菇王国就归\
-我统治了！哇哈哈\
+我会把你弹开，然\
+后蘑菇王国就归我\
+统治了！哇哈哈\
 哈！")
 
 smlua_text_utils_dialog_replace(DIALOG_094, 1, 4, 30, 200, "在斜坡上好好助\
@@ -823,8 +810,8 @@ smlua_text_utils_dialog_replace(DIALOG_096, 1, 6, 30, 200, "这里的路很窄�
 如果你知道什么对\
 你有好处，就别吵\
 醒正在睡觉的\
-人！慢慢移动，\
-轻点脚步。")
+人！慢慢移动，轻\
+点脚步。")
 
 smlua_text_utils_dialog_replace(DIALOG_097, 1, 3, 30, 200, "嗨马力欧！我的画\
 怎么样？小心别把\
@@ -856,21 +843,20 @@ smlua_text_utils_dialog_replace(DIALOG_101, 1, 6, 95, 200, "啊！放……开�
 看！咿——！\
 叽叽！")
 
-smlua_text_utils_dialog_replace(DIALOG_102, 1, 6, 30, 200, "嘘！布布超级害\
-羞。如果你直视它\
-们的眼睛，它们就\
-会消失，但如果你\
-转过身，它们又会\
-重新出现。它们\
-消失的时候打不\
+smlua_text_utils_dialog_replace(DIALOG_102, 1, 6, 30, 200, "嘘！害羞幽灵超级\
+害羞。如果你直视\
+它们的眼睛，它们\
+就会消失，但如果\
+你转过身，它们又\
+会重新出现。它\
+们消失的时候打不\
 到，所以要从背后\
 偷偷靠近然后出\
 拳。")
 
-smlua_text_utils_dialog_replace(DIALOG_103, 1, 4, 95, 200, "必须在四座塔上停\
+smlua_text_utils_dialog_replace(DIALOG_103, 1, 3, 95, 200, "必须在四座塔上停\
 留……然后在顶峰\
-就会闪耀\
-光芒……")
+就会闪耀光芒……")
 
 smlua_text_utils_dialog_replace(DIALOG_104, 1, 6, 30, 200, "你做到了，马力\
 欧！你把蘑菇王国\
@@ -895,18 +881,17 @@ smlua_text_utils_dialog_replace(DIALOG_107, 1, 2, 95, 200, "……跟随……�
 
 smlua_text_utils_dialog_replace(DIALOG_108, 1, 4, 95, 200, "布——！淘气大\
 师、恐怖之塔、\
-大布布来了！\
+大害羞幽灵来了！\
 咔哈哈哈……")
 
 smlua_text_utils_dialog_replace(DIALOG_109, 1, 2, 95, 200, "你找到了通往观景\
 台的秘密入口！")
 
-smlua_text_utils_dialog_replace(DIALOG_110, 1, 6, 95, 200, "我需要一个好脑\
+smlua_text_utils_dialog_replace(DIALOG_110, 1, 5, 95, 200, "我需要一个好脑\
 袋。你知道有谁需\
 要一个好身体吗？\
 拜托！如果你知道\
-的话我会\
-跟着你！")
+的话我会跟着你！")
 
 smlua_text_utils_dialog_replace(DIALOG_111, 1, 5, 95, 200, "完美！多么棒的新\
 身体！来——这是\
@@ -940,9 +925,9 @@ smlua_text_utils_dialog_replace(DIALOG_114, 1, 6, 95, 200, "嘿，你就是打�
 配当王。只是一块\
 可怜的垫脚石。\
 别以为我会像那\
-堆鹅卵石一样，\
-我可是一整块全新\
-的石板！")
+堆鹅卵石一样，我\
+可是一整块全新的\
+石板！")
 
 smlua_text_utils_dialog_replace(DIALOG_115, 1, 6, 95, 200, "为什么你们把我们\
 踩得像什么都不\
@@ -972,8 +957,8 @@ smlua_text_utils_dialog_replace(DIALOG_119, 1, 6, 30, 200, "哼！我有点大�
 姬。哇哈哈！\
 你别想再从我这里\
 拿到星星了！\
-我还没跟你完，\
-但现在先放你走。\
+我还没跟你完，但\
+现在先放你走。\
 你会为此付出代价\
 的……以后！")
 
@@ -982,8 +967,8 @@ smlua_text_utils_dialog_replace(DIALOG_120, 1, 6, 30, 200, "哇啊啊！难道�
 星星的力量这次让\
 我失望了。就当是\
 平局吧。下次我会\
-以完美状态\
-出现。\
+以完美状态出\
+现。\
 \
 如果你想见你宝贵\
 的公主，就来塔\
@@ -996,16 +981,16 @@ smlua_text_utils_dialog_replace(DIALOG_121, 1, 6, 30, 200, "啊啊！我不敢�
 能量……我本该能\
 把你像虫子一样压\
 扁！\
-别以为你赢了，\
-马力欧。只要我的\
-部队还拿着我给他\
-们的120颗力量\
-之星中的任何一\
-颗，他们就有力\
-量继续在各地制造\
-混乱，展示蘑菇王\
-国真正统治者的力\
-量！哇哈哈哈！")
+别以为你赢了，马\
+力欧。只要我的部\
+队还拿着我给他们\
+的120颗力量之星中\
+的任何一颗，他们\
+就有力量继续在\
+各地制造混乱，展\
+示蘑菇王国真正统\
+治者的力量！哇哈\
+哈哈！")
 
 smlua_text_utils_dialog_replace(DIALOG_122, 1, 3, 30, 200, "--警告--\
 水管目前不安全，\
@@ -1045,8 +1030,8 @@ smlua_text_utils_dialog_replace(DIALOG_127, 3, 6, 30, 200, "地下湖\
 左：废弃矿山\
 ///（关闭）\
 这里住着一条温柔\
-的海龙。拍它的背\
-让它低下头。\
+的海龙。拍它的\
+背让它低下头。\
 别成为它的午餐。")
 
 smlua_text_utils_dialog_replace(DIALOG_128, 1, 4, 95, 200, "你必须以荣誉战\
@@ -1078,21 +1063,20 @@ smlua_text_utils_dialog_replace(DIALOG_131, 1, 6, 30, 200, "欢迎来到飞行�
 心的塔顶红色开\
 关。触发开关后，\
 你找到的所有红色\
-方块都会变成\
-实体。\
+方块都会变成实\
+体。\
 \
 试试飞行帽！\
-做三级跳起飞，\
-按[Z]着陆。\
+做三级跳起飞，按\
+[Z]着陆。\
 \
 向后拉摇杆上升，\
 向前推俯冲，就像\
 开飞机一样。")
 
-smlua_text_utils_dialog_replace(DIALOG_132, 1, 4, 30, 200, "喂，别想作弊！\
+smlua_text_utils_dialog_replace(DIALOG_132, 1, 3, 30, 200, "喂，别想作弊！\
 你被取消资格了！\
-下次要公\
-平竞争！")
+下次要公平竞争！")
 
 smlua_text_utils_dialog_replace(DIALOG_133, 1, 6, 30, 200, "见到你真高兴！\
 公主……还有\
@@ -1116,11 +1100,11 @@ smlua_text_utils_dialog_replace(DIALOG_133, 1, 6, 30, 200, "见到你真高兴�
 从有炸弹兵画的那\
 个开始。那是唯一\
 没被酷霸王封印的\
-房间。收集八颗\
-力量之星后，你\
-就能打开带大星星\
-的门。公主一定在\
-里面！")
+房间。收集八颗力\
+量之星后，你就\
+能打开带大星星的\
+门。公主一定在里\
+面！")
 
 smlua_text_utils_dialog_replace(DIALOG_134, 1, 6, 30, 200, "星星的名字也是寻\
 找它们的提示。\
@@ -1142,13 +1126,13 @@ smlua_text_utils_dialog_replace(DIALOG_135, 1, 6, 30, 200, "是酷霸王偷走�
 \
 \
 他在每个关卡里\
-藏了六颗星星，\
-但有些关卡只有按\
-下帽子开关后才能\
-找到全部。你找到\
-的星星会显示在每\
-个关卡的开始\
-画面。\
+藏了六颗星星，但\
+有些关卡只有按下\
+帽子开关后才能找\
+到全部。你找到的\
+星星会显示在每个\
+关卡的开始画\
+面。\
 \
 \
 如果想看看已经打\
@@ -1188,24 +1172,23 @@ smlua_text_utils_dialog_replace(DIALOG_137, 1, 6, 30, 200, "谢谢你，马力�
 随着你找回力量之\
 星，城堡正在恢复\
 力量，你也把酷霸\
-王赶出了这里，\
-让他去了前面的\
-区域。对了，你有\
-在收集硬币吗？\
+王赶出了这里，让\
+他去了前面的区\
+域。对了，你有在\
+收集硬币吗？\
 在15个关卡中每个\
-收集100枚硬币会\
-出现特殊星星！")
+收集100枚硬币会出\
+现特殊星星！")
 
 smlua_text_utils_dialog_replace(DIALOG_138, 1, 4, 30, 200, "天哪，那颗★一定\
 非常强大，才能对\
 普通的花毛毛造成\
 那样的效果……")
 
-smlua_text_utils_dialog_replace(DIALOG_139, 1, 5, 30, 200, "谢谢你处理掉那个\
+smlua_text_utils_dialog_replace(DIALOG_139, 1, 4, 30, 200, "谢谢你处理掉那个\
 巨大的怪物！\
 看起来有些树甚至\
-开始重新\
-生长了！")
+开始重新生长了！")
 
 smlua_text_utils_dialog_replace(DIALOG_140, 1, 6, 30, 200, "所以你又在找力量\
 之星了，马力欧？\
@@ -1218,9 +1201,9 @@ smlua_text_utils_dialog_replace(DIALOG_140, 1, 6, 30, 200, "所以你又在找�
 它……")
 
 smlua_text_utils_dialog_replace(DIALOG_141, 1, 5, 150, 200, "你找回了一颗力量\
-之星！继续找，\
-你还需要7颗才能\
-打开任何被封印的\
+之星！继续找，你\
+还需要7颗才能打\
+开任何被封印的\
 门。")
 
 smlua_text_utils_dialog_replace(DIALOG_142, 1, 4, 150, 200, "你应该偶尔休息一\
@@ -1263,14 +1246,14 @@ smlua_text_utils_dialog_replace(DIALOG_147, 1, 6, 30, 200, "你有在使用帽�
 关卡中的彩色帽子\
 开关。只有在找回\
 一些力量之星后才\
-能找到隐藏\
-关卡。\
+能找到隐藏关\
+卡。\
 \
 帽子方块非常有\
 用！红色是飞行\
 帽，绿色是金属\
-帽，蓝色是隐\
-身帽。")
+帽，蓝色是隐身\
+帽。")
 
 smlua_text_utils_dialog_replace(DIALOG_148, 1, 6, 30, 200, "通知：一年一度的\
 『查克亚能扔多\
@@ -1287,9 +1270,9 @@ smlua_text_utils_dialog_replace(DIALOG_148, 1, 6, 30, 200, "通知：一年一�
 smlua_text_utils_dialog_replace(DIALOG_149, 1, 6, 30, 200, "糟糕透了！自从那\
 个巨大的花毛毛出\
 现后，它就一直在\
-狂暴地吃东西，\
-现在几乎没有树剩\
-下了！\
+狂暴地吃东西，现\
+在几乎没有树剩下\
+了！\
 嘿，如果你有追踪\
 巨型吃树花毛毛的\
 经验，你的帮助一\
@@ -1343,16 +1326,16 @@ smlua_text_utils_dialog_replace(DIALOG_157, 1, 6, 30, 200, "冻死了！在这�
 索的地方。\
 这里有非常危险的\
 落差，更别提那些\
-冰冷的敌人了，\
-所以一定要小心脚\
+冰冷的敌人了，所\
+以一定要小心脚\
 下！")
 
 smlua_text_utils_dialog_replace(DIALOG_158, 1, 6, 30, 200, "谢谢你打败了炸弹\
 王，马力欧！\
 有了这颗找回的力\
-量之星的力量，\
-我们也许能彻底打\
-垮敌人！")
+量之星的力量，我\
+们也许能彻底打垮\
+敌人！")
 
 smlua_text_utils_dialog_replace(DIALOG_159, 1, 6, 30, 200, "啊，又是你！\
 我看到你打败了砰\
@@ -1390,13 +1373,13 @@ smlua_text_utils_dialog_replace(DIALOG_161, 1, 6, 30, 200, "嗨，马力欧！\
 经封印了通往塔上\
 的所有门，但只要\
 你收集足够的力量\
-之星打破封印，\
-就能通过。祝你好\
+之星打破封印，就\
+能通过。祝你好\
 运！")
 
 smlua_text_utils_dialog_replace(DIALOG_162, 1, 6, 30, 200, "不——！你怎么能\
-把我给部队的120\
-颗力量之星全部拿\
+把我给部队的120颗\
+力量之星全部拿\
 走！？看起来这次\
 你真的破坏了我的\
 阴谋。不过记\
@@ -1405,8 +1388,8 @@ smlua_text_utils_dialog_replace(DIALOG_162, 1, 6, 30, 200, "不——！你怎�
 一面！")
 
 smlua_text_utils_dialog_replace(DIALOG_163, 1, 6, 30, 200, "不——！你怎么能\
-把我给部队的120\
-颗力量之星全部拿\
+把我给部队的120颗\
+力量之星全部拿\
 走！？看起来这次\
 你真的破坏了我的\
 阴谋。不过记\
@@ -1416,25 +1399,25 @@ smlua_text_utils_dialog_replace(DIALOG_163, 1, 6, 30, 200, "不——！你怎�
 
 smlua_text_utils_dialog_replace(DIALOG_164, 1, 6, 30, 200, "马力欧！最近怎么\
 样，伙计？我最近\
-没怎么滑滑道，\
-所以状态不太好。\
+没怎么滑滑道，所\
+以状态不太好。\
 不过我随时准备来\
 一场精彩的比\
 赛。怎么样？\
 准备……开始……\
 \
-//出发//不去")
+//出发///不去")
 
 smlua_text_utils_dialog_replace(DIALOG_165, 1, 5, 30, 200, "哇，观景台终于可\
 以安全上去了！\
-也该是时候了，\
-我一直很想看看这\
-些景色。")
+也该是时候了，我\
+一直很想看看这些\
+景色。")
 
 smlua_text_utils_dialog_replace(DIALOG_166, 1, 4, 30, 200, "那个大怪物终于走\
-了，我真高兴，\
-我都开始觉得再也\
-见不到阳光了！")
+了，我真高兴，我\
+都开始觉得再也见\
+不到阳光了！")
 
 smlua_text_utils_dialog_replace(DIALOG_167, 1, 6, 30, 200, "您好，欢迎来到天\
 空乐园度假村！\
@@ -1461,8 +1444,8 @@ smlua_text_utils_dialog_replace(DIALOG_169, 1, 6, 30, 200, "嘘！想找挑战�
 对于星光大道老\
 手，在以『超级马\
 力欧星光大道』为\
-活动romhack开启\
-大厅前按住L键试\
+活动romhack开启大\
+厅前按住L键试\
 试！")
 
 function dialog_replace()
@@ -1484,8 +1467,8 @@ function dialog_replace()
 对于星光大道老\
 手，在以『超级马\
 力欧星光大道』为\
-活动romhack开启\
-大厅前按住L键试\
+活动romhack开启大\
+厅前按住L键试\
 试！")
       end
 end
